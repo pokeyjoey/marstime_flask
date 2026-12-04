@@ -2,3 +2,4 @@ marstime/
 *.java
 *.pyc
 *.swp
+venv/
