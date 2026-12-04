@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(git status)",
+      "PowerShell(git status *)",
+      "PowerShell(git diff)",
+      "PowerShell(git diff --stat)",
+      "PowerShell(git diff --cached)",
+      "PowerShell(git diff --cached --stat)",
+      "PowerShell(git log --oneline)",
+      "PowerShell(git log --oneline -1)",
+      "PowerShell(git log --oneline -3)",
+      "PowerShell(git log --oneline -5)",
+      "PowerShell(git show --stat HEAD)",
+      "PowerShell(git branch)",
+      "PowerShell(git branch -v)",
+      "PowerShell(git ls-files *)",
+      "PowerShell(.\\venv\\Scripts\\python.exe -m pytest -q)"
+    ],
+    "ask": [
+      "PowerShell(git commit *)",
+      "PowerShell(git push *)",
+      "PowerShell(git reset *)",
+      "PowerShell(git checkout *)",
+      "PowerShell(git restore *)",
+      "PowerShell(Remove-Item *)"
+    ],
+    "deny": [
+      "Edit(app/mars/marsdate.py)",
+      "Edit(app/mars/tests/test_marsdate.py)"
+    ]
+  }
+}
