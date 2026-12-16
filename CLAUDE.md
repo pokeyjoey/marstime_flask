@@ -15,8 +15,12 @@ A Flask site that converts Earth dates to Robert Zubrin's Mars calendar (see `RE
 - Run the tests: `.\venv\Scripts\python.exe -m pytest -q` (checked 2026-12-04: `9 passed`)
 - Run the app: `.\venv\Scripts\python.exe run.py`, then open http://127.0.0.1:5000 (not yet checked)
 
+- Static site, run in `web/`: `npm install` (once), `npm run dev`, `npm test`, `npm run build`
+
 ## Layout
 
+- `web/`: the Vue 3 + Vite static site, hosted on Cloudflare Pages (see `web/README.md`)
+- `web/src/lib/marsdate.js`: JavaScript port of `marsdate.py`; keep the two in step
 - `app/mars/marsdate.py`: the date conversion (`MarsDate`)
 - `app/mars/tests/test_marsdate.py`: pytest tests
 - `app/views.py`: Flask routes
