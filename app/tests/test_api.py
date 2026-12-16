@@ -69,18 +69,9 @@ def test_date_before_calendar_start_is_rejected(client):
     assert 'error' in response.get_json()
 
 
-@pytest.mark.xfail(
-    strict=True,
-    raises=AssertionError,
-    reason="Known bug: day 0 near the Mars new year (marsdate.py:71, :106)",
-)
 def test_day_of_month_is_never_zero(client):
-    # Months start on sol 1, so "0 Gemini" should not exist. Today MarsDate
-    # returns "0 Gemini III" for this date, so this test is expected to fail.
-    # Once the bug is fixed it passes, strict=True reports that as a failure,
-    # and the xfail marker should be removed.
+    # Months start on sol 1. This date used to return "0 Gemini III".
     response = get_marsdate(client, '1964-10-01')
 
     assert response.status_code == 200
-    day = int(response.get_json()['mars_date'].split()[0])
-    assert day >= 1
+    assert response.get_json()['mars_date'] == '56 Taurus II'

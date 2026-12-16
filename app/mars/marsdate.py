@@ -70,6 +70,13 @@ class MarsDate(object):
         mars_date_complete = (mars_date - mars_year)
         day_of_year_mars = round(self.SOLS_IN_YEAR * mars_date_complete)
 
+        # Less than half a sol into a new year rounds down to sol 0, which
+        # does not exist. The nearest whole sol is the last one of the
+        # previous year, 56 Taurus.
+        if day_of_year_mars == 0:
+            mars_year -= 1
+            day_of_year_mars = self.SOLS_IN_YEAR
+
         # calculate the Martian month and day of month
         month_mars = self._month_mars(day_of_year_mars)
         day_mars = self._month_mars_day_of_month(day_of_year_mars)
