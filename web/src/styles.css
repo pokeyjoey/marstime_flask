@@ -1,0 +1,151 @@
+/* Martian sunset: iron-red hero, dust-pink page, and blue (the color of a
+   sunset on Mars) kept for links, controls and the "you are here" marker. */
+:root {
+  --iron: #35130d;
+  --rust: #a33d1c;
+  --butterscotch: #e9b98c;
+  --dust: #f9f0eb;
+  --dust-deep: #efdcd2;
+  --line: #dcc0b2;
+  --ink: #2c1814;
+  --ink-soft: #6d4c42;
+  --sunset: #1c5d84;
+  --sunset-light: #94cdec;
+
+  --serif: 'Newsreader Variable', Georgia, 'Times New Roman', serif;
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --gutter: clamp(1rem, 5vw, 3rem);
+  --page: 64rem;
+  --measure: 38rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--dust);
+  color: var(--ink);
+  font-family: var(--sans);
+  line-height: 1.5;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--serif);
+  font-weight: 500;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2rem, 6vw, 3.25rem);
+}
+
+h2 {
+  font-size: 1.6rem;
+}
+
+a {
+  color: var(--sunset);
+  text-underline-offset: 0.15em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--sunset);
+  outline-offset: 3px;
+}
+
+.on-dark :focus-visible {
+  outline-color: var(--sunset-light);
+}
+
+/* Centers content and keeps it off the screen edges. */
+.page {
+  width: 100%;
+  max-width: calc(var(--page) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.stack {
+  display: grid;
+  gap: clamp(2rem, 5vw, 3rem);
+  padding-block: clamp(2rem, 6vw, 4rem);
+}
+
+/* Grid items may shrink below their content, so nothing widens the page. */
+.stack > * {
+  min-width: 0;
+}
+
+.lede {
+  margin-top: 0.75rem;
+  max-width: var(--measure);
+  color: var(--ink-soft);
+  font-size: 1.1rem;
+}
+
+.prose {
+  display: grid;
+  gap: 1.25rem;
+  max-width: var(--measure);
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  line-height: 1.65;
+}
+
+.next {
+  font-weight: 600;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+th,
+td {
+  padding: 0.7rem 1rem 0.7rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+th:last-child,
+td:last-child {
+  padding-right: 0;
+}
+
+thead th {
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  font-weight: 600;
+  vertical-align: bottom;
+}
+
+tbody th {
+  font-weight: 600;
+}
+
+@media (max-width: 34rem) {
+  table {
+    font-size: 0.925rem;
+  }
+
+  th,
+  td {
+    padding-right: 0.6rem;
+  }
+}

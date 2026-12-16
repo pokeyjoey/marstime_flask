@@ -1,14 +1,12 @@
 <script setup>
+import SiteHeader from './components/SiteHeader.vue'
+import SiteFooter from './components/SiteFooter.vue'
 </script>
 
 <template>
-  <nav>
-    <RouterLink to="/">Home</RouterLink>
-    <RouterLink to="/calculate">Calculate</RouterLink>
-    <RouterLink to="/history">History</RouterLink>
-    <RouterLink to="/areogator">Areogator</RouterLink>
-  </nav>
+  <SiteHeader />
   <main>
     <RouterView />
   </main>
+  <SiteFooter />
 </template>

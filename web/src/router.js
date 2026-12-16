@@ -41,10 +41,7 @@ export function createAppRouter(history = createWebHistory()) {
     history,
     routes,
     scrollBehavior(to, from, savedPosition) {
-      if (savedPosition) return savedPosition
-      // Changing only the query (picking a date) should not move the page.
-      if (to.path === from.path) return false
-      return { top: 0 }
+      return savedPosition ?? { top: 0 }
     },
   })
 
