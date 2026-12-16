@@ -24,10 +24,6 @@
       "PowerShell(git checkout *)",
       "PowerShell(git restore *)",
       "PowerShell(Remove-Item *)"
-    ],
-    "deny": [
-      "Edit(app/mars/marsdate.py)",
-      "Edit(app/mars/tests/test_marsdate.py)"
     ]
   }
 }

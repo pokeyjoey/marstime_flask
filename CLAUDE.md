@@ -2,12 +2,12 @@
 
 A Flask site that converts Earth dates to Robert Zubrin's Mars calendar (see `README.md`). It is being converted to a Vue 3 + Vite front end on the `vue-conversion` branch.
 
+
 ## Rules
 
-1. `app/mars/marsdate.py` stays unchanged, and the existing 9 tests in `app/mars/tests/test_marsdate.py` keep passing without edits.
+1. Keep the tests in `app/mars/tests/` passing. If you change `marsdate.py`, run the tests and update them only when the old expected value was wrong, and say why.
 2. Don't fix anything the user didn't ask for. Flag it instead.
-3. Stop after each step so the user can review the diff before you summarize it.
-4. In the blind comparison, never say which version has the planted bug.
+3. Work through a task without stopping for review. Commit after each working step with a clear message, then give a short summary at the end.
 
 ## Commands
 

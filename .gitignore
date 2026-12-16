@@ -3,3 +3,4 @@ marstime/
 *.pyc
 *.swp
 venv/
+.vscode/
