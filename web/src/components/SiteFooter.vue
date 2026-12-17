@@ -3,19 +3,21 @@ const groups = [
   {
     title: 'Time on Mars',
     links: [
-      ['Wikipedia - Timekeeping on Mars', 'http://en.wikipedia.org/wiki/Timekeeping_on_Mars/'],
-      ['NASA - Mars24 Sunclock : Time on Mars', 'http://www.giss.nasa.gov/tools/mars24/'],
-      ['NASA - Mars Time Keeping Algorithms', 'http://www.giss.nasa.gov/tools/mars24/help/algorithm.html/'],
-      ["Marking Time on Burroughs' Barsoom", 'http://www.erbzine.com/mag16/1630.html'],
+      ['Wikipedia - Timekeeping on Mars', 'https://en.wikipedia.org/wiki/Timekeeping_on_Mars'],
+      ['NASA - Mars24 Sunclock : Time on Mars', 'https://www.giss.nasa.gov/tools/mars24/'],
+      ['NASA - Mars Time Keeping Algorithms', 'https://www.giss.nasa.gov/tools/mars24/help/algorithm.html'],
+      ["Marking Time on Burroughs' Barsoom", 'https://www.erbzine.com/mag16/1630.html'],
+      ['Mars Clock - InterImm', 'https://interimm.org/mars-clock/en/'],
     ],
   },
   {
     title: 'Martian Exploration and Settlement',
     links: [
-      ['The Mars Society', 'http://www.marssociety.org/'],
-      ['The Mars Society - Ohio Chapter', 'http://chapters.marssociety.org/usa/oh/'],
-      ['JPL - Mars Exploration Rovers', 'http://mars.nasa.gov/mer/home/'],
-      ['JPL - Mars Science Laboratory', 'http://mars.jpl.nasa.gov/msl/'],
+      ['SpaceX - Mars', 'https://www.spacex.com/humanspaceflight/mars/'],
+      ['Rocket Lab - ESCAPADE', 'https://rocketlabcorp.com/missions/escapade/'],
+      ['NASA - Mars Exploration Program', 'https://science.nasa.gov/planetary-science/programs/mars-exploration/'],
+      ['NASA - Perseverance Rover', 'https://science.nasa.gov/mission/mars-2020-perseverance/'],
+      ['The Mars Society', 'https://www.marssociety.org/'],
     ],
   },
 ]
