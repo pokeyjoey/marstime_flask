@@ -30,7 +30,7 @@ const groups = [
         <h2>{{ group.title }}</h2>
         <ul>
           <li v-for="[label, href] in group.links" :key="href">
-            <a :href="href">{{ label }}</a>
+            <a :href="href" target="_blank" rel="noopener noreferrer">{{ label }}</a>
           </li>
         </ul>
       </section>
